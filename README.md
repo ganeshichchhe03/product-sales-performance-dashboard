@@ -1,7 +1,5 @@
 # Product Sales Performance Dashboard
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811) ![DAX](https://img.shields.io/badge/DAX-Measures-0B4A80)
-
 An interactive Power BI report that shows where revenue comes from, who buys, which products perform and where the business risks are.
 
 > **Note:** This personal project uses a synthetic dataset. The figures do not represent a real business.
@@ -149,12 +147,6 @@ ADDCOLUMNS(
     "Month", FORMAT([Date], "MMM"),
     "Month No", MONTH([Date])
 )
-```
-
-**Year-Month (column)**
-
-```dax
-Year-Month = FORMAT('Date'[Date], "MMM yyyy")
 ```
 
 **Year table**
