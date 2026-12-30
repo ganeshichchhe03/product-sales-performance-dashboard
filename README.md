@@ -14,7 +14,7 @@ An interactive Power BI report that shows where revenue comes from, who buys, wh
 ## Dashboard Preview
 
 ### Sales Performance
-<img width="611" height="343" alt="Screenshot 2026-12-30 202443" src="https://github.com/user-attachments/assets/cc5232f4-e10b-4f3c-afb3-72ef2b1cfda0" />
+<img width="613" height="342" alt="Screenshot 2026-12-30 202656" src="https://github.com/user-attachments/assets/559cf6c9-51a7-41a6-a766-d33b7d0a958d" />
 
 ### Product Performance
 <img width="611" height="341" alt="Screenshot 2026-12-30 193432" src="https://github.com/user-attachments/assets/46bf02fe-2eef-4539-a3b3-55178234e1e8" />
