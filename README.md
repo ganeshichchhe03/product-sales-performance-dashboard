@@ -4,6 +4,12 @@ An interactive Power BI report that shows where revenue comes from, who buys, wh
 
 > **Note:** This personal project uses a synthetic dataset. The figures do not represent a real business.
 
+## Headline Metrics
+
+| Total Sales | Total Orders | Active Customers | Avg Order Value | Repeat Customers | Est. Margin |
+|---|---|---|---|---|---|
+| €29.36M | 27,659 | 18.48K | €1.06K | 37.14% | €11.69M (39.81%) |
+
 ## Business Questions
 
 - How are sales changing over time?
@@ -22,19 +28,16 @@ An interactive Power BI report that shows where revenue comes from, who buys, wh
 ### Business Glossary
 <img width="604" height="335" alt="Screenshot 2026-12-30 193317" src="https://github.com/user-attachments/assets/9337173c-c108-46a0-860f-920ce327234f" />
 
-## Headline Metrics
-
-| Total Sales | Total Orders | Active Customers | Avg Order Value | Repeat Customers | Est. Margin |
-|---|---|---|---|---|---|
-| €29.36M | 27,659 | 18.48K | €1.06K | 37.14% | €11.69M (39.81%) |
-
 ## Key Insights
 
-- **Growth:** sales rose about 180%, from €5.84M in 2012 to €16.34M in 2013, after an 18% fall from 2011.
+- **Growth:** sales rose about 180%, from €5.84M in 2012 to €16.34M in 2013, after a fall of about 17% from 2011.
+- **Category:** Bikes generate about 96% of revenue (€28.32M).
 - **Markets:** the United States and Australia contribute about 62% of sales.
 - **Products:** High-Performer products deliver about 94% of revenue.
 - **Margin:** Accessories have a higher estimated margin (62.76%) than Bikes (39.23%), on much smaller sales.
-- **Customers:** the 30-39 age group leads with €10.4M.
+- **Customers:** the 30-39 age group leads (€10.43M), and the top 10 customers contribute under 1% of revenue.
+
+*Year-based comparisons use full years (2011-2013). 2010 and 2014 are partial.*
 
 ## Risks and Recommendations
 
@@ -44,8 +47,6 @@ An interactive Power BI report that shows where revenue comes from, who buys, wh
 | Only 37% of customers ordered more than once | Test follow-up offers or a loyalty programme |
 | Sales depend heavily on two countries | Explore growth in the UK, Germany, France and Canada |
 | About €0.2M of sales has an Unknown country | Fix missing values in the source data |
-
-*Year-based comparisons use full years (2011-2013). 2010 and 2014 are partial.*
 
 ## Report Features
 
@@ -59,54 +60,6 @@ An interactive Power BI report that shows where revenue comes from, who buys, wh
 ## Data Model
 
 <img width="615" height="366" alt="Screenshot 2026-12-30 200617" src="https://github.com/user-attachments/assets/5fc9d7d4-a176-436c-a353-f8d1491e4e79" />
-
-
-## Key Metrics
-
-| Metric | Value |
-|---|---|
-| Total Sales | €29.36M |
-| Total Orders | 27,659 |
-| Active Customers | 18K |
-| Avg Order Value | €1.06K |
-| Repeat Customer % | 37% |
-| Products Sold | 130 |
-| Est. Margin | €11.69M (39.81%) |
-
-## Business Problem
-
-Sales, customer and product data sit in separate tables. This dashboard brings them together to show where revenue comes from, who buys, and where the risks are.
-
-## Key Insights
-
-- Sales grew about 180% from 2012 (€5.84M) to 2013 (€16.34M).
-- Bikes generate about 96% of revenue (€28.32M).
-- The United States and Australia together contribute about 62% of sales.
-- High-Performer products account for about 94% of revenue.
-- The 30-39 age group has the highest sales (€10.43M).
-- The top 10 customers contribute less than 1% of revenue, so there is little reliance on any single customer.
-
-The year-over-year chart shows full years only (2011-2013). 2010 and 2014 are partial.
-
-## Red Flags and Recommendations
-
-| Red Flag | Recommendation |
-|---|---|
-| About 96% of revenue depends on Bikes | Bundle accessories with bikes to grow other categories |
-| Only 37% of customers are repeat buyers | Test follow-up offers or a loyalty programme |
-| Sales fell about 18% from 2011 to 2012 | Investigate the cause by country and product |
-| Sales are concentrated in two countries | Explore growth in the UK, Germany, France and Canada |
-| The 20-29 age group contributes about 3% | Review whether this group is worth targeting |
-| About €0.2M of sales has an Unknown country | Fix the missing values in the source data |
-
-## Features
-
-- Slicers for Year, Country, Category and Subcategory
-- Top 10 customers, monthly trend and year-over-year comparison
-- Customer, product and age group segmentation
-- Product volume vs estimated margin analysis
-
-## Data Model
 
 | Table | Role |
 |---|---|
